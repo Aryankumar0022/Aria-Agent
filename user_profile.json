@@ -1,0 +1,36 @@
+{
+  "user": {
+    "name": "Aryan",
+    "email": "aryanarya4002@gmail.com",
+    "location": "New Delhi, India"
+  },
+  "preferences": {
+    "food": [
+      "veg food"
+    ],
+    "avoid": [
+      "non veg food"
+    ],
+    "dining_budget": 1500,
+    "currency": "INR",
+    "appointment_time": "mornings",
+    "max_travel_time": "30 minutes",
+    "hotel_budget": 10000,
+    "hotel_min_rating": 4.0,
+    "travel_preferences": [
+      "mountains",
+      "clean rooms",
+      "free breakfast"
+    ],
+    "preferred_platforms": [
+      "MakeMyTrip",
+      "Booking.com"
+    ]
+  },
+  "history": {
+    "last_restaurant": "Xero Degrees Kashmiri Gate",
+    "last_appointment": "Clove Dental Clinic - Karol Bagh",
+    "bookings_this_month": 18,
+    "last_hotel": "Zana By The Ganges"
+  }
+}

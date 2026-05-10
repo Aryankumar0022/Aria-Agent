@@ -1,0 +1,82 @@
+{
+  "conversation_summaries": [
+    {
+      "type": "conversation_summary",
+      "content": "User asked: I wanna a buy phone in narela, budget - 20k to 25k rs. suggest me some place... | Tools used: search_web | Result: Here are some places in Narela, Delhi where you can buy a mobile phone within your budget of ₹20,000...",
+      "timestamp": "2026-05-10T13:16:34.201332"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Find me nice spas in delhi... | Tools used: find_places | Result: Here are some nice spas in Delhi:\n\n1. **La Bella Luxury Spa** ⭐ 4.9\n   - 📍 Address: 2nd floor, A-262...",
+      "timestamp": "2026-05-10T13:28:02.072962"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Book me an appointment with a doctor in narela on 14th of may at 2pm. Mark this in calendar also.... | Tools used: find_places | Result: Here are some doctors in Narela, Delhi where you can book an appointment:\n\n1. **DR SONU HOSPITAL** ⭐...",
+      "timestamp": "2026-05-10T17:16:52.137651"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Sushila Hospital - Super Speciality Hospital And Trauma Centre ... | Tools used: book_event | Result: Your appointment with **Sushila Hospital - Super Speciality Hospital And Trauma Centre** has been su...",
+      "timestamp": "2026-05-10T17:17:24.214192"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Suggest me a good gaming turf in narela ... | Tools used: find_places | Result: Here are some gaming turfs in and around Narela, Delhi:\n\n1. **SPORTS COMPLEX** ⭐ 3.9\n   - 📍 Address:...",
+      "timestamp": "2026-05-10T17:20:13.501758"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: What is the distance between number 3 and narela... | Tools used: none | Result: The distance between **Smash2Play Box Cricket & Football Turf | Connaught Place** and Narela, Delhi ...",
+      "timestamp": "2026-05-10T17:21:40.549754"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: I want some good restaurant which have dining in kashmiri gate, new delhi. Give me top 5 restaurants and book the number 1 restaurant for dine out  at... | Tools used: find_places, book_event | Result: Here are the top 5 restaurants with dining in Kashmiri Gate, New Delhi:\n\n1. **Xero Degrees Kashmiri ...",
+      "timestamp": "2026-05-10T17:24:32.139334"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Plan me a trip to rishikesh for 2 days. My budget is 20k rs. Make sure you book the hotel which is near Ganges River and it should have rating of abov... | Tools used: search_web, book_event, create_schedule | Result: Your trip to Rishikesh has been successfully planned and booked. Here are the details:\n\n- **Hotel:**...",
+      "timestamp": "2026-05-10T17:28:58.280051"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: What are some of the good spa in New delhi. The spa should have pedicure included. Also please make sure the rating is above 4.5. Now please mark in t... | Tools used: find_places, book_event | Result: Here are some top-rated spas in New Delhi that offer pedicure services:\n\n1. **Exotic Tuscan Luxury S...",
+      "timestamp": "2026-05-10T17:30:57.363074"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: can you book me a dentist appointment on 29 may from 3 pm to 4 pm.... | Tools used: find_places, book_event | Result: It seems there's a scheduling conflict with your spa appointment at Exotic Tuscan Luxury Spa on May ...",
+      "timestamp": "2026-05-10T17:32:08.888879"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Okay please do it from 5 pm to 6 pm... | Tools used: find_places, book_event | Result: Your dentist appointment at **Clove Dental Clinic - Karol Bagh** has been successfully booked for Ma...",
+      "timestamp": "2026-05-10T17:32:50.638030"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: List out all the bookings and appointments made in the month of May... | Tools used: view_calendar | Result: It seems there are no bookings or appointments currently listed in your calendar for the month of Ma...",
+      "timestamp": "2026-05-10T17:44:58.699709"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: There are in the month of may ... | Tools used: view_calendar | Result: Here are your bookings and appointments for May 2026:\n\n1. **Exotic Tuscan Luxury Spa**\n   - 📅 Date: ...",
+      "timestamp": "2026-05-10T17:48:13.405480"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Do you know what are my preferences... | Tools used: none | Result: Yes, I have access to your preferences based on the information you've provided and our past interac...",
+      "timestamp": "2026-05-10T17:50:33.186693"
+    },
+    {
+      "type": "conversation_summary",
+      "content": "User asked: Okay , i want you to find me the hotel in chennai which cost not more than 6000 for 2 days. After that book me the top one which has the rating of 4.5... | Tools used: find_places, book_event | Result: It seems there's a scheduling conflict with your existing appointment at StyleCo Salon on May 11th. ...",
+      "timestamp": "2026-05-10T17:51:48.422813"
+    }
+  ],
+  "learned_preferences": [],
+  "key_facts": [],
+  "total_interactions": 15
+}

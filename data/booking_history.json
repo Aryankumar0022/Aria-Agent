@@ -1,0 +1,231 @@
+{
+  "bookings": [
+    {
+      "id": "bk_001",
+      "type": "restaurant",
+      "name": "Carbone",
+      "date": "2026-05-09",
+      "time": "19:00",
+      "status": "confirmed",
+      "details": {
+        "cuisine": "Italian",
+        "price_range": "$75 avg",
+        "rating": 4.8,
+        "address": "181 Thompson St, Austin, TX"
+      },
+      "created_at": "2026-05-08T14:30:00Z"
+    },
+    {
+      "id": "bk_002",
+      "type": "appointment",
+      "name": "Dr. Smith - Dentist",
+      "date": "2026-05-10",
+      "time": "10:00",
+      "status": "confirmed",
+      "details": {
+        "service": "Routine checkup",
+        "address": "450 Medical Pkwy, Austin, TX",
+        "phone": "(512) 555-0123"
+      },
+      "created_at": "2026-05-07T09:15:00Z"
+    },
+    {
+      "id": "bk_003",
+      "type": "appointment",
+      "name": "StyleCo Salon",
+      "date": "2026-05-11",
+      "time": "14:00",
+      "status": "confirmed",
+      "details": {
+        "service": "Haircut",
+        "address": "820 S Congress Ave, Austin, TX",
+        "phone": "(512) 555-0456"
+      },
+      "created_at": "2026-05-06T11:00:00Z"
+    },
+    {
+      "id": "bk_004",
+      "type": "appointment",
+      "name": "Arora Dental Clinic",
+      "date": "2026-05-12",
+      "time": "13:00",
+      "status": "confirmed",
+      "details": {
+        "address": "shastri market, 2354, Shivaji Nagar, Narela Mandi, Narela, Delhi, 110040, India",
+        "rating": 5.0,
+        "service": "dentist"
+      },
+      "created_at": "2026-05-10T00:57:46.005289Z",
+      "google_event_id": "8h9f62br1o1f2vims7mkr4qkac"
+    },
+    {
+      "id": "bk_005",
+      "type": "appointment",
+      "name": "Krisshnaa Dental & Multispeciality Care",
+      "date": "2026-05-13",
+      "time": "10:00",
+      "status": "confirmed",
+      "details": {
+        "address": "74, Kishan Ganj Market, Old Rohtak Rd, Railway Officers Colony, Sarai Rohilla, New Delhi, Delhi, 110007, India",
+        "phone": "078369 83698",
+        "service": "Dental Appointment"
+      },
+      "created_at": "2026-05-10T01:22:09.615641Z",
+      "google_event_id": "r4s3ifp2761oo96j870j3sdvk0"
+    },
+    {
+      "id": "bk_006",
+      "type": "appointment",
+      "name": "Glitz & Bliss Salon",
+      "date": "2026-05-15",
+      "time": "16:00",
+      "status": "confirmed",
+      "details": {
+        "address": "Panchsheel Park, Delhi",
+        "price_range": "Under ₹500",
+        "service": "Spa session"
+      },
+      "created_at": "2026-05-10T01:39:32.035219Z",
+      "google_event_id": "rhk8csvvq7nhdsonlfhfls9f8o"
+    },
+    {
+      "id": "bk_007",
+      "type": "hotel",
+      "name": "Radisson Jass Shimla",
+      "date": "2026-06-05",
+      "time": "14:00",
+      "status": "confirmed",
+      "details": {
+        "address": "Shimla, Himachal Pradesh, India",
+        "price_range": "₹20,060",
+        "rating": 5.0
+      },
+      "created_at": "2026-05-10T01:50:13.314811Z",
+      "google_event_id": "nad74l43bt640pgia48o27hqd0"
+    },
+    {
+      "id": "bk_008",
+      "type": "appointment",
+      "name": "Study Block 1",
+      "date": "2026-07-05",
+      "time": "07:00",
+      "status": "confirmed",
+      "details": {
+        "service": "AI Orchestration Study"
+      },
+      "created_at": "2026-05-10T08:50:50.944195Z",
+      "google_event_id": "4mp2nv3i5a0agrvt3v4jjqg0kg"
+    },
+    {
+      "id": "bk_009",
+      "type": "appointment",
+      "name": "Study Block 2",
+      "date": "2026-07-05",
+      "time": "11:30",
+      "status": "confirmed",
+      "details": {
+        "service": "AI Orchestration Study"
+      },
+      "created_at": "2026-05-10T08:50:53.698801Z",
+      "google_event_id": "8m227q5tboda8vcttf097km93c"
+    },
+    {
+      "id": "bk_010",
+      "type": "appointment",
+      "name": "Sushila Hospital - Super Speciality Hospital And Trauma Centre",
+      "date": "2026-05-14",
+      "time": "14:00",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 60,
+        "address": "Gali no.9, Safiabad Rd, Gautam Colony, Narela, New Delhi, Delhi, 110040, India",
+        "phone": "098114 94085",
+        "service": "Doctor Appointment"
+      },
+      "created_at": "2026-05-10T17:17:21.182072Z",
+      "google_event_id": "8ppngp33fkfup95mg6mbib1ubk"
+    },
+    {
+      "id": "bk_011",
+      "type": "meeting",
+      "name": "Party with Friends",
+      "date": "2026-05-18",
+      "time": "20:00",
+      "duration_minutes": 120,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 120
+      },
+      "created_at": "2026-05-10T17:24:27.325741Z",
+      "google_event_id": "p28q4bq5r3nibmj1k6r1rab1h0"
+    },
+    {
+      "id": "bk_012",
+      "type": "hotel",
+      "name": "Zana By The Ganges",
+      "date": "2026-06-03",
+      "time": "14:00",
+      "duration_minutes": 2880,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 2880,
+        "address": "Near Ganges River, Rishikesh, India",
+        "price_range": "10000 INR for 2 days",
+        "rating": 4.5
+      },
+      "created_at": "2026-05-10T17:28:53.093658Z",
+      "google_event_id": "ruarkrrlpopc8v996c9nol8p98"
+    },
+    {
+      "id": "bk_013",
+      "type": "hotel",
+      "name": "Stay at Zana By The Ganges",
+      "date": "2026-06-05",
+      "time": "14:00",
+      "duration_minutes": 2880,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 2880,
+        "schedule": "Rishikesh Trip"
+      },
+      "created_at": "2026-05-10T17:28:54.965821Z",
+      "google_event_id": "jbfqbthvlpgtrnb1545t3ud5hs"
+    },
+    {
+      "id": "bk_014",
+      "type": "appointment",
+      "name": "Exotic Tuscan Luxury Spa",
+      "date": "2026-05-29",
+      "time": "14:00",
+      "duration_minutes": 120,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 120,
+        "address": "Ground Floor, 263, Bhishma Pitamah Marg, Block A, Defence Colony, New Delhi, Delhi 110003, India",
+        "rating": 5.0,
+        "service": "pedicure"
+      },
+      "created_at": "2026-05-10T17:30:52.521090Z",
+      "google_event_id": "ajhf7du25fuopp8l337g6fsdv0"
+    },
+    {
+      "id": "bk_015",
+      "type": "appointment",
+      "name": "Clove Dental Clinic - Karol Bagh",
+      "date": "2026-05-29",
+      "time": "17:00",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "details": {
+        "duration_minutes": 60,
+        "address": "New Rohtak Rd, near Hotel Crown Continental, Block 59, Karol Bagh, New Delhi, Delhi, 110005, India",
+        "rating": 4.9,
+        "phone": "011 6927 1059",
+        "service": "dentist"
+      },
+      "created_at": "2026-05-10T17:32:47.271022Z",
+      "google_event_id": "0rpkr91l28f9j2ptii9s620sn0"
+    }
+  ]
+}
